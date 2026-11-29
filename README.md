@@ -1,17 +1,6 @@
-# bmi
 
-A new Flutter project.
 
-## Getting Started
+https://github.com/user-attachments/assets/71ba1258-e03c-4896-860d-2823263ad5f2
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="504" height="1031" alt="Screenshot 2026-11-29 225540" src="https://github.com/user-attachments/assets/37214d95-b39a-4bdd-8365-b3b3e12bd493" />
+<img width="509" height="1038" alt="Screenshot 2026-11-29 225521" src="https://github.com/user-attachments/assets/d17aca10-3aed-4ae2-a6fa-50c3d060987b" />
